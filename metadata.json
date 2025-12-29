@@ -1,0 +1,8 @@
+{
+  "name": "Youngkraft Tech",
+  "description": "A high-performance artisanal e-commerce platform featuring AI-powered product discovery, persistent cart management, and a robust checkout flow.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
